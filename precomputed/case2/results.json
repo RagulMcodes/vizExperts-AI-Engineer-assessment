@@ -1,0 +1,353 @@
+{
+ "params": {
+  "min_score": 1.5,
+  "min_contrast": 2.0,
+  "min_ref_sim": 0.5,
+  "tol_pos_pct": 20.0,
+  "tol_size_pct": 20.0
+ },
+ "n_parts": 32,
+ "mask_note": "RGB mask, integer labels read from R channel",
+ "cad_note": "CAD render provided",
+ "has_reference": false,
+ "photos": [
+  {
+   "name": "BG_00",
+   "alignment": "ecc_affine+ecc_h",
+   "summary": {
+    "present": 6,
+    "absent": 2,
+    "changed": 0,
+    "not_visible": 24,
+    "misplaced": 0,
+    "wrong_size": 0
+   },
+   "parts": [
+    {
+     "id": 1,
+     "name": "Side cover 2",
+     "pixel_value": 1,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 2,
+     "name": "Side cover-1",
+     "pixel_value": 2,
+     "visible_pixels": 258252,
+     "contrast": 6.86,
+     "on_inside": 13.8,
+     "score": 68.64,
+     "status": "PRESENT",
+     "ps2_basis": "vs CAD",
+     "offset_px": 5.1,
+     "offset_dx": 1.0,
+     "offset_dy": 5.0,
+     "offset_pct": 0.9,
+     "size_ratio": 1.02,
+     "size_err_pct": 2.0,
+     "ps2_verdict": "OK"
+    },
+    {
+     "id": 3,
+     "name": "Large_washer-2",
+     "pixel_value": 3,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 4,
+     "name": "Large_washer-3",
+     "pixel_value": 4,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 5,
+     "name": "Large_washer-4",
+     "pixel_value": 5,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 6,
+     "name": "Large_washer-5",
+     "pixel_value": 6,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 7,
+     "name": "Large_washer-1",
+     "pixel_value": 7,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 8,
+     "name": "Small_Washer_2",
+     "pixel_value": 8,
+     "visible_pixels": 20,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 9,
+     "name": "Small_Washer_1",
+     "pixel_value": 9,
+     "visible_pixels": 22,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 10,
+     "name": "Nuts_M10_5",
+     "pixel_value": 10,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 11,
+     "name": "Nuts_M10_4",
+     "pixel_value": 11,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 12,
+     "name": "Nuts_M10_3",
+     "pixel_value": 12,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 13,
+     "name": "Nuts_M10_2",
+     "pixel_value": 13,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 14,
+     "name": "Nuts_M10_1",
+     "pixel_value": 14,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 15,
+     "name": "Bolts_M10_5",
+     "pixel_value": 15,
+     "visible_pixels": 1944,
+     "contrast": 37.09,
+     "on_inside": 3.83,
+     "score": 141.88,
+     "status": "PRESENT",
+     "ps2_basis": "vs CAD",
+     "offset_px": 2.2,
+     "offset_dx": -1.0,
+     "offset_dy": 2.0,
+     "offset_pct": 4.5,
+     "size_ratio": 1.062,
+     "size_err_pct": 6.2,
+     "ps2_verdict": "OK"
+    },
+    {
+     "id": 16,
+     "name": "Bolts_M10_4",
+     "pixel_value": 16,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 17,
+     "name": "Bolts_M10_3",
+     "pixel_value": 17,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 18,
+     "name": "Bolts_M10_2",
+     "pixel_value": 18,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 19,
+     "name": "Bolts_M10_1",
+     "pixel_value": 19,
+     "visible_pixels": 2222,
+     "contrast": 25.75,
+     "on_inside": 1.24,
+     "score": 31.83,
+     "status": "PRESENT",
+     "ps2_basis": "vs CAD",
+     "offset_px": 5.8,
+     "offset_dx": -5.0,
+     "offset_dy": -3.0,
+     "offset_pct": 11.0,
+     "size_ratio": 1.02,
+     "size_err_pct": 2.0,
+     "ps2_verdict": "OK"
+    },
+    {
+     "id": 20,
+     "name": "Nuts_M8_6",
+     "pixel_value": 20,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 21,
+     "name": "Nuts_M8_5",
+     "pixel_value": 21,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 22,
+     "name": "Nuts_M8_4",
+     "pixel_value": 22,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 23,
+     "name": "Nuts_M8_3",
+     "pixel_value": 23,
+     "visible_pixels": 28,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 24,
+     "name": "Nuts_M8_2",
+     "pixel_value": 24,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 25,
+     "name": "Nuts_M8_1",
+     "pixel_value": 25,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 26,
+     "name": "Bolts_M8_6",
+     "pixel_value": 26,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 27,
+     "name": "Bolts_M8_5",
+     "pixel_value": 27,
+     "visible_pixels": 0,
+     "status": "NOT_VISIBLE",
+     "reason": "too few pixels visible in the CAD view to judge"
+    },
+    {
+     "id": 28,
+     "name": "Bolts_M8_4",
+     "pixel_value": 28,
+     "visible_pixels": 5650,
+     "contrast": 27.96,
+     "on_inside": 1.43,
+     "score": 40.03,
+     "status": "PRESENT",
+     "ps2_basis": "vs CAD",
+     "offset_px": 2.0,
+     "offset_dx": 0.0,
+     "offset_dy": 2.0,
+     "offset_pct": 2.4,
+     "size_ratio": 1.02,
+     "size_err_pct": 2.0,
+     "ps2_verdict": "OK"
+    },
+    {
+     "id": 29,
+     "name": "Bolts_M8_3",
+     "pixel_value": 29,
+     "visible_pixels": 5504,
+     "contrast": 27.39,
+     "on_inside": 1.44,
+     "score": 39.44,
+     "status": "PRESENT",
+     "ps2_basis": "vs CAD",
+     "offset_px": 7.3,
+     "offset_dx": 2.0,
+     "offset_dy": 7.0,
+     "offset_pct": 8.7,
+     "size_ratio": 0.979,
+     "size_err_pct": -2.1,
+     "ps2_verdict": "OK"
+    },
+    {
+     "id": 30,
+     "name": "Bolts_M8_2",
+     "pixel_value": 30,
+     "visible_pixels": 5777,
+     "contrast": 3.93,
+     "on_inside": 0.26,
+     "score": 1.01,
+     "reason": "edges sit inside the outline (e.g. an empty hole)",
+     "status": "ABSENT"
+    },
+    {
+     "id": 31,
+     "name": "Bolts_M8_1",
+     "pixel_value": 31,
+     "visible_pixels": 5858,
+     "contrast": 3.24,
+     "on_inside": 0.16,
+     "score": 0.52,
+     "reason": "edges sit inside the outline (e.g. an empty hole)",
+     "status": "ABSENT"
+    },
+    {
+     "id": 32,
+     "name": "Box",
+     "pixel_value": 32,
+     "visible_pixels": 799611,
+     "contrast": 10.15,
+     "on_inside": 11.87,
+     "score": 101.46,
+     "status": "PRESENT",
+     "ps2_note": "large part: it defines the frame the alignment fits, so its position is not judged"
+    }
+   ],
+   "images": {
+    "cad": "0_cad.jpg",
+    "real": "0_real.jpg",
+    "cad_present": "0_cad_present.jpg",
+    "real_present": "0_real_present.jpg",
+    "real_absent": "0_real_absent.jpg",
+    "geometry": "0_geometry.jpg",
+    "alignment": "0_alignment.jpg"
+   }
+  }
+ ]
+}

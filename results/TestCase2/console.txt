@@ -1,0 +1,19 @@
+JSON : data/AI_sample_CAD/TestCase2/0000.json
+MASK : data/AI_sample_CAD/TestCase2/Mask_00_00.bmp
+CAD  : data/AI_sample_CAD/TestCase2/FG_00.png
+REAL : data/AI_sample_CAD/TestCase2/BG_00.png
+32 parts in JSON; mask 2902x2176 (RGB mask, integer labels read from R channel; CAD render provided)
+
+== BG_00  (alignment: ecc_affine+ecc_h, edge overlap 0.787)
+  # part                          status       contrast  on/in  score   | PS2: offset  size  verdict
+  2 Side cover-1                  PRESENT           6.8  13.60   68.4   |     1% x1.02  OK
+ 15 Bolts_M10_5                   PRESENT          35.8   4.72  168.8   |     2% x1.02  OK
+ 19 Bolts_M10_1                   PRESENT          29.0   1.71   49.6   |     9% x1.02  OK
+ 28 Bolts_M8_4                    PRESENT          27.1   1.36   36.9   |     1% x1.06  OK
+ 29 Bolts_M8_3                    PRESENT          26.6   1.36   36.2   |    10% x0.98  OK
+ 30 Bolts_M8_2                    ABSENT            4.1   0.28    1.1
+ 31 Bolts_M8_1                    ABSENT            3.2   0.16    0.5
+ 32 Box                           PRESENT          10.0  11.44  100.0
+    (24 part(s) not visible in this view)
+
+Outputs written to /home/claude/cad_part_check/results/TestCase2

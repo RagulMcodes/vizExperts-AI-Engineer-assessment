@@ -1,0 +1,17 @@
+{
+  "BG_00.png": [],
+  "BG_00_TestImage.png": [
+    "Bolt_4"
+  ],
+  "BG_00_TestImage2.png": [
+    "Bolt_1",
+    "Bolt_2"
+  ],
+  "BG_00_TestImage3.png": [
+    "Bolt_1",
+    "Bolt_2",
+    "Bolt_3",
+    "Bolt_4",
+    "Cover_Plate"
+  ]
+}
